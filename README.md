@@ -78,8 +78,14 @@ docker run -p 8000:8000 voice-chatapp-powered-by-openai
    The interface is simple, elegant, and interactive — feeling natural for both casual chats and productivity tasks.
 
 ---
+## Live Demo 
+  Note: This demo project is not mine. My api requests was limited , and the limitation has over. That's why I'm sharing another demo version of this project.
+  [Click to experiance the project](https://ai-personal-assistant.xs6r134s1i6.us-east.codeengine.appdomain.cloud/)
+
+---
 
 ## 🎨 UI Highlights
+
 
 - Responsive design for desktops and mobile
 - Voice input/output controls
